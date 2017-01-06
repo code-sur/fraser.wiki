@@ -8,4 +8,4 @@
 
 ## Development
 * Gmail account: `fraser.quote@gmail.com`
-* Twitter account: `fraser_quote`
+* Twitter account: `fraser_quote_T`
